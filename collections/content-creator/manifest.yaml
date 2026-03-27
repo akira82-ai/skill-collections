@@ -1,0 +1,11 @@
+name: content-creator
+display_name: "内容创作者"
+version: "1.0.0"
+description: "精选适合内容创作者和媒体作者的 Claude Code 技能包"
+author: "agiray"
+tags:
+  - writing
+  - content-creation
+  - media
+  - blogging
+  - research
