@@ -9,7 +9,7 @@ set -euo pipefail
 #   bash install.sh content-creator
 #   bash install.sh
 
-REPO_BASE="https://raw.githubusercontent.com/agiray/skill-collections/main"
+REPO_BASE="https://raw.githubusercontent.com/akira82-ai/skill-collections/main"
 
 show_help() {
     cat <<'EOF'

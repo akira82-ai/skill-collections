@@ -5,7 +5,7 @@
 ## 快速开始
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/agiray/skill-collections/main/install.sh | bash -s -- content-creator
+curl -sSL https://raw.githubusercontent.com/akira82-ai/skill-collections/main/install.sh | bash -s -- content-creator
 ```
 
 ## 可用集合
